@@ -5,4 +5,9 @@ Welcome to the web development notes for Yale's "Applications in the Digital Hum
 * Different components of a web application and their purpose: HTML/CSS/JavaScript/HTTP
 * Brief History of the Web: How we got into the current mess
 * JavaScript is a functional language
-* 
+* Node.js, npm, webpack: javascript build environment and server-side js
+* Server-side: routes, authentication, ...
+* Vue: a client-side framework
+* Bootstrap and vue-bootstrap: creating user interfaces
+* Client-side routing
+* SQL: integrating a database
