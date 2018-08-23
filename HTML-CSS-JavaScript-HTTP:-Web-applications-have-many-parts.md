@@ -31,6 +31,16 @@ Concretely, you will end up caring about only a few aspects of HTTP, not all of 
 
 * **Custom Headers**: The HTTP protocol defines a series of standard headers, but you can also add arbitrary headers of your own.  APIs on the client/web-browser side help you to specify those headers, and server APIs help you access them.  A very common uses of custom headers is supplying authentication information to prove your identity, but they come up in some other situations as well.
 
-### HTML
+### HTML and the DOM
+
+HTML, or Hypertext Markup Language, is the format for specifying the content of web pages.  If you aren't already familiar with it, [read the HTML section of the CS50 notes](https://docs.cs50.net/2017/fall/notes/6/lecture6.html) and continue with the [CS50 lecture video](https://www.youtube.com/watch?v=PUPDGbnpSjw) to 1:22:30.  The CS50 IDE referred to in the notes and video is based on the Cloud 9 IDE (www.c9.io) that we will help you set up in class and recommend you use.  w3schools.com also has a [good HTML tutorial](https://www.w3schools.com/html/default.asp).
+
+As HTML has evolved, its intended scope has yo-yo'd, leading to a somewhat messy result.  It was created to [simplify access to information with CERN](https://webfoundation.org/about/vision/history-of-the-web/) via a text-based browser.  It had no support for graphics, and included tags such as <EM> (for emphasize) and <STRONG> that indicated semantic intent rather than appearance.  Early, text-based web browsers typically rendered EM as underlined and STRONG as bold-face.  Graphical web browser, on the other hand, usually render EM tags as italic.
+
+In short order, a team led by Marc Andreessen at NCSA developed the graphical [NCSA Mosaic](http://www.ncsa.illinois.edu/enabling/mosaic) web browser, considered the granddaddy of all modern web browsers.  New tags started showing up for images and to describe the presentation (rather than purpose) of text, such as the <B> and <I> tags for bold and underline.
+
+Andreessen subsequently founded Netscape Communications and released the Netscape web browser.  Fearing that web browsers and the internet might threaten its Windows monopoly, Microsoft licensed Mosaic and used it as the basis for Internet Explorer.  The result was a fierce competition between Netscape and Microsoft for web browser dominance, with each browser introducing new tags and other features to one-up each other and encourage web sites to target on browser or the other.  Some of these include tables (still useful), frames (mostly replaced by <DIV> tags now), iframes (<DIV> tags have largely supplanted IE's original iframe tag, but iframes are now used for other purposes), the much-reviled <BLINK> tag, javascript, VBScript (Microsoft's effort to subvert javascript), CSS, and the document object model (DOM).
+
+Modern HTML therefore
 
 ### CSS
