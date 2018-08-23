@@ -20,6 +20,17 @@ JavaScript is also known as ECMAScript.  Technically, JavaScript is the name of 
 
 ### HTTP
 
+HTTP, or Hypertext Transfer Protocol, is the set of commands that your computer/web browser (the client) uses to communicate with the web server.  For the most part, you don't need to deal directly with HTTP, except at a very high level, so you only need to get a little flavor of it.  To that end, read [CS50's notes on HTTP](https://docs.cs50.net/2017/fall/notes/6/lecture6.html), and watch the first 53 minutes of [CS50's lecture video on HTTP](https://www.youtube.com/watch?v=PUPDGbnpSjw).  Feel free to watch at high speed, and **focus especially on using the network tab Chrome's developer tools to see the HTTP requests**.  And remember, you're trying to get a feel for what is going on behind the scenes, not more.
+
+Concretely, you will end up caring about only a few aspects of HTTP, not all of which are covered in the CS50 lecture.  You'll be able to learn them as you need them, but here is a quick overview:
+
+* **GET** requests: The basic way to request a file (including a web page) from a web server is a GET request.  This type of request just includes a URL, possibly followed by URL-encoded parameters, `https://cs112.cs.yale.edu/18sp/admin/dashboard.html?user=bb746` (no, this URL doesn't actually work).  The `?user=bb746` at the end of URL provides extra information to the web server, specifically that we are requesting the dashboard for user bb746.  It's equivalent to passing arguments to a function, and is a simple way to send small pieces of information to the server.  Every web server development framework includes an API to easily access the get parameters, so you don't have to worry about the icky bits.
+
+* **POST** requests: When you need to provide lots of information to the server, such as submitting the contents of a form or uploading a file, a POST request allows you to provide the data in the _body_ of the uploaded request.  Post requests are also useful when you don't want the extra parameters to show up as part of the URL. 
+ They look a lot like the response to a get request, with a set of headers followed by the web page you asked the server to provide, except the client sends it to the server.  As with GET parameters, you will have APIs to access the POST data conveniently on the server side.  Note also that it is perfectly possibly to have GET-style, URL-encoded parameters on a POST request, in addition to the uploaded data.
+
+* **Custom Headers**: The HTTP protocol defines a series of standard headers, but you can also add arbitrary headers of your own.  APIs on the client/web-browser side help you to specify those headers, and server APIs help you access them.  A very common uses of custom headers is supplying authentication information to prove your identity, but they come up in some other situations as well.
+
 ### HTML
 
 ### CSS
