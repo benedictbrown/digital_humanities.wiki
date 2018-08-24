@@ -39,8 +39,22 @@ As HTML has evolved, its intended scope has yo-yo'd, leading to a somewhat messy
 
 In short order, a team led by Marc Andreessen at NCSA developed the graphical [NCSA Mosaic](http://www.ncsa.illinois.edu/enabling/mosaic) web browser, considered the granddaddy of all modern web browsers.  New tags started showing up for images and to describe the presentation (rather than purpose) of text, such as the <B> and <I> tags for bold and underline.
 
-Andreessen subsequently founded Netscape Communications and released the Netscape web browser.  Fearing that web browsers and the internet might threaten its Windows monopoly, Microsoft licensed Mosaic and used it as the basis for Internet Explorer.  The result was a fierce competition between Netscape and Microsoft for web browser dominance, with each browser introducing new tags and other features to one-up each other and encourage web sites to target on browser or the other.  Some of these include tables (still useful), frames (mostly replaced by <DIV> tags now), iframes (<DIV> tags have largely supplanted IE's original iframe tag, but iframes are now used for other purposes), the much-reviled <BLINK> tag, javascript, VBScript (Microsoft's effort to subvert javascript), CSS, and the document object model (DOM).
+Andreessen subsequently founded Netscape Communications and released the Netscape web browser.  Fearing that web browsers and the internet might threaten its Windows monopoly, Microsoft licensed Mosaic and used it as the basis for Internet Explorer.  The result was a fierce competition between Netscape and Microsoft for web browser dominance, with each browser introducing new tags and other features to one-up each other and encourage web sites to target on browser or the other.  Some of these include tables, frames (mostly replaced by &lt;DIV&gt; tags now), iframes (&lt;DIV&gt; tags have largely supplanted IE's original iframe tag, but iframes are now used for other purposes), the much-reviled &lt;BLINK&gt; tag, javascript, vbscript (Microsoft's effort to subvert javascript), CSS, and the document object model (DOM).
 
-Modern HTML therefore
+Modern HTML and javascript are fortunately more rational and consistent across browsers, but still retain the jumble of old tags.  There's nothing wrong with using most of them, but think of the tags as providing the structure of the document.  The actual appearance is now usually specified in CSS (see below).  In other words, you now get to specify whether the &lt;I&gt; tag should indicate italics, underlining, or something else entirely in an accompanying CSS file.
+
+Even better, you can invent a new tag and define its behavior using CSS and/or javascript.  When a browser sees a tag it doesn't recognize, like
+
+`<NEWTAG>Digital Humanities Rock</NEWTAG>`
+
+it will behave by default as if the tag does not exist.  But you are free to specify the formatting for &lt;NEWTAG&gt; using CSS, and you can fiddle with it from javascript.
+
+The core bits of HTML to focus on now are therefore less the tags themselves, than certain attributes you can supply to them.  Specifically, any tag can include an id attribute and a class attribute.  For example:
+
+`<NEWTAG id="benedict" class="yale harvard">Digital Humanities Rock</NEWTAG>`
+
+The id attribute should be unique, and lets you easily format or manipulate a specific tag.  The class does not have to be unique, and lets you specify or manipulate groups of tags.  You can list more than one class for a tag by separating them with spaces.  The example above applies two classes to the passage: "yale" and "harvard".
+
+**DOM**: Associated with HTML is the Document Object Model, or DOM.  The DOM is just a way of accessing and manipulating parts of a document from within CSS and javascript.  It lets you easily access all tags of the same type--all &lt;IMG&gt; tags, for example--all tags of a specific class, or a specific tag based on its id.  The term DOM pops up frequently, but isn't worth worrying about in more detail than this.
 
 ### CSS
