@@ -72,3 +72,7 @@ CSS is applied in layers.  Every new tag layers its style on top of the styles a
 looks perfectly innocuous.  But suppose the "yale" style specifies blue text and the "harvard" style specifies crimson text.  Will "some text" show up as blue or crimson?  There are well-defined rules for these situations, but they're pretty inscrutable.
 
 The best way to sort out which styles apply and design new styles is to once again turn to the browser's developer tools.  Along with the Network pane, Chrome has an "Elements" pane that shows the page's HTML and CSS.  Firefox and Safari have similar facilities.  Click on a tag in the HTML source, and the styles sub-pane will show you all the CSS that applies.  Better yet, any styling that has been replaced by one of the other style rules is crossed out.  Hover over a style rule, and a checkbox will appear to let you turn it on and off.  You can even edit the style rules or add new ones to immediately see their effect.  (Your changes will not be saved when you reload the page, so don't forget to copy any changes you want to keep into the appropriate CSS file.)
+
+Here's a screenshot of part of the Elements view for this page:
+
+![Chrome's Elements developer tool](https://github.com/benedictbrown/web_development_tutorial/blob/wiki-images/elements.png)
