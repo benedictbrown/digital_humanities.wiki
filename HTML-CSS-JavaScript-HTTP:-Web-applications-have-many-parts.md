@@ -58,3 +58,17 @@ The id attribute should be unique, and lets you easily format or manipulate a sp
 **DOM**: Associated with HTML is the Document Object Model, or DOM.  The DOM is just a way of accessing and manipulating parts of a document from within CSS and javascript.  It lets you easily access all tags of the same type--all &lt;IMG&gt; tags, for example--all tags of a specific class, or a specific tag based on its id.  The term DOM pops up frequently, but isn't worth worrying about in more detail than this.
 
 ### CSS
+
+The final piece of the puzzle for a modern web page is Cascading Style Sheets.  Now review the rest of the [CS50 HTTP lecture notes](https://docs.cs50.net/2017/fall/notes/6/lecture6.html) and [watch the remainder of the lecture](https://www.youtube.com/watch?v=PUPDGbnpSjw) (1:22:30 to the end).  Once again, w3schools has [a good CSS tutorial](https://www.w3schools.com/css/default.asp), but it's not important to rush into learning CSS immediately.  The basic things to keep in the back of your mind for now are:
+
+* `tag_name { ... }` specifies the style to apply to `<tag_name>`
+* `.class_name { ... }` with a . before the class name specifies the style to apply to any tag with a `class="class_name"` attribute
+* `#id_name { ... }` specifies the style to apply to the single tag with the `id="id_name"` attribute
+
+CSS is applied in layers.  Every new tag layers its style on top of the styles applied by surrounding tags.  When the multiple conflicting styles apply, the style associated with the innermost tag normally wins.  For any particular tag, styles might come from surrounding tags, styles associated with the particular tag, styles associated with one or more of the tags classes, and styles associated with the tag's id.  Frequently, the many applicable styles directly conflict with each other.  For example:
+
+`<span class="yale "harvard">some text</span>`
+
+looks perfectly innocuous.  But suppose the "yale" style specifies blue text and the "harvard" style specifies crimson text.  Will "some text" show up as blue or crimson?  There are well-defined rules for these situations, but they're pretty inscrutable.
+
+The best way to sort out which styles apply and design new styles is to once again turn to the browser's developer tools.  Along with the Network pane, Chrome has an "Elements" pane that shows the page's HTML and CSS.  Firefox and Safari have similar facilities.  Click on a tag in the HTML source, and the styles sub-pane will show you all the CSS that applies.  Better yet, any styling that has been replaced by one of the other style rules is crossed out.  Hover over a style rule, and a checkbox will appear to let you turn it on and off.  You can even edit the style rules or add new ones to immediately see their effect.  (Your changes will not be saved when you reload the page, so don't forget to copy any changes you want to keep into the appropriate CSS file.)
