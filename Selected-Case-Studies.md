@@ -1,4 +1,4 @@
-_Help expand this list by including particularly excellent DH Projects that you have come across/_
+_Help expand this list by including particularly excellent DH Projects that you have come across_
 
 **Mapping**
 
