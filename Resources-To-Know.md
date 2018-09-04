@@ -1,15 +1,9 @@
 
-
-**Resources To Know**
-
 _This document is a list of only a fraction of the DH resources out there. It aims to include some of the more popular tools, and those best suited to getting started in your research. If you come across something particularly excellent, please help contribute to this wiki by posting a link and description._
 
 **Yale Digital Humanities Laboratory:**
 
-The Digital Humanities Lab has a number of valuable resources. I highly recommend you stop by for a visit (they are currently located on the 3
-
-# rd
- floor of Sterling but are moving to a large new location on the first floor mid-September).
+The Digital Humanities Lab has a number of valuable resources. I highly recommend you stop by for a visit (they are currently located on the 3rd floor of Sterling but are moving to a large new location on the first floor mid-September).
 
 They hold office hours from 2-3pm Monday-Thursday, and by appointment. They have a fantastic staff who are delighted to work with you, as well as many physical resources including a library of digital humanities readings, hard drives of data sets for analysis, and advanced computer technologies and monitors. Their website also contains a number of valuable resources that they have developed or have linked to from the outside. Check them out at [here](http://dhlab.yale.edu/).
 
@@ -55,12 +49,7 @@ _Especially for those interested in data analytics and text mining._
 
 [The Stone and the Shell](https://tedunderwood.com/)
 
-_Text mining, Google N-Grams, 18_
-
-# th
- _and 19_
-# th
- _century literature_
+_Text mining, Google N-Grams, 18th and 19th century literature_
 
 [Catherine D&#39;Ignazio&#39;s Blog](http://www.kanarinka.com/)
 
@@ -68,13 +57,13 @@ Focus on data literacy, feminist tech, civic art, data visualization, and democr
 
 [Sapping Attention](http://sappingattention.blogspot.com/)
 
-_Digital Humanities: Using tools from the 1990s to answer questions from the 1960s about 19th century America by Ben Schmidti_
+_Digital Humanities: Using tools from the 1990s to answer questions from the 1960s about 19th century America by Ben Schmidt_
 
 
 
 **Guides / Tutorials:**
 
-[UCLA Center for Digitial Humanities](http://dh101.humanities.ucla.edu/)
+[UCLA Center for Digital Humanities](http://dh101.humanities.ucla.edu/)
 
 [The Programming Historian](https://programminghistorian.org/)
 
