@@ -1,0 +1,218 @@
+
+
+**Resources To Know**
+
+_This document is a list of only a fraction of the DH resources out there. It aims to include some of the more popular tools, and those best suited to getting started in your research. If you come across something particularly excellent, please help contribute to this wiki by posting a link and description._
+
+**Yale Digital Humanities Laboratory:**
+
+The Digital Humanities Lab has a number of valuable resources. I highly recommend you stop by for a visit (they are currently located on the 3
+
+# rd
+ floor of Sterling but are moving to a large new location on the first floor mid-September).
+
+They hold office hours from 2-3pm Monday-Thursday, and by appointment. They have a fantastic staff who are delighted to work with you, as well as many physical resources including a library of digital humanities readings, hard drives of data sets for analysis, and advanced computer technologies and monitors. Their website also contains a number of valuable resources that they have developed or have linked to from the outside. Check them out at [here](http://dhlab.yale.edu/).
+
+They also offer a series of workshops throughout the year and are happy to take requests for future workshops. You can find the schedule, as well as recordings / [resources from past workshops](http://dhlab.yale.edu/resources/workshops.html).
+
+
+
+**Yale StatLab**
+
+If your project involves statistics, or working with R, Matlab, Stata, LaTeX, survey data analysis, etc., you should make a visit to the StatLab. They offer [walk-in help](http://statlab.yale.edu/walkin_help/) as well as a regular series of [workshops.](http://statlab.yale.edu/workshops/)
+
+
+
+**Yale Workshop on Digital Rolls and Fragments**
+
+Training on TEI markup, codicology, and more. Find more information and a schedule of workshop events [here](https://digitalrollsandfragments.com/workshops/).
+
+**Journals**
+
+[Digital Humanities Quarterly](http://www.digitalhumanities.org/dhq/)
+
+[Journal of Digital Humanities](http://journalofdigitalhumanities.org/)
+
+[Debates in the Digital Humanities](http://dhdebates.gc.cuny.edu/)
+
+
+
+**Blogs**
+
+[Miriam Posner&#39;s Blog](http://miriamposner.com/blog/)
+
+_A lot of focus on learning the fundamentals of Digital Humanities, describing the courses she teaches, readings, and exercises. Links to her github page for workshops on some technologies like Palladio, Google Fusion Tables, Cytoscape, and more._
+
+
+
+[History From Below](https://sarahemilybond.com/)
+
+_Musings on Daily Life in the Ancient and Early Medieval Mediterranean By Sarah E. Bond._
+
+[Matthew Jockers](http://www.matthewjockers.net/)
+
+_Especially for those interested in data analytics and text mining._
+
+[The Stone and the Shell](https://tedunderwood.com/)
+
+_Text mining, Google N-Grams, 18_
+
+# th
+ _and 19_
+# th
+ _century literature_
+
+[Catherine D&#39;Ignazio&#39;s Blog](http://www.kanarinka.com/)
+
+Focus on data literacy, feminist tech, civic art, data visualization, and democratizing data and techonology.
+
+[Sapping Attention](http://sappingattention.blogspot.com/)
+
+_Digital Humanities: Using tools from the 1990s to answer questions from the 1960s about 19th century America by Ben Schmidti_
+
+
+
+**Guides / Tutorials:**
+
+[UCLA Center for Digitial Humanities](http://dh101.humanities.ucla.edu/)
+
+[The Programming Historian](https://programminghistorian.org/)
+
+[Codecademy](https://www.codecademy.com/)
+
+
+
+**Digital Tools**
+
+[Digital Resource Tools Directory](http://dirtdirectory.org/)
+
+
+
+  **Mapping / Plotting**
+
+
+
+[Plotly - line charts in Python](https://plot.ly/python/line-charts/)
+
+[Open Street Map](https://www.openstreetmap.org/)
+
+[Leaflet](https://leafletjs.com/)
+
+A JS library for mobile-friendly maps (see an example of mapping New Haven trees [here](https://github.com/EEYale/WebMappingResources/blob/master/TreesWithLeaflet/dixwellTrees.geojson))
+
+
+
+
+
+**Topic Modeling**
+
+[InPhO Topic Explorer](http://inphodata.cogs.indiana.edu/)
+
+  **N-Grams**
+
+ [Google Books N-Grams](https://books.google.com/ngrams)
+
+[How the Internet Talks, Reddit N-Gram Viewer, Five Thirty Eight](http://projects.fivethirtyeight.com/reddit-ngram/?keyword=agender.aromantic.cisgender.genderqueer&amp;start=20071015&amp;end=20150831&amp;smoothing=10)
+
+[Chronicling America N-Gram Viewer](http://bookworm.culturomics.org/ChronAm)
+
+
+
+**Data Visualization**
+
+[30 Free Data Visualization Tools](https://www.computerworld.com/article/2506820/business-intelligence/business-intelligence-chart-and-image-gallery-30-free-tools-for-data-visualization-and-analysis.html)
+
+[ggplot2](http://ggplot2.org/)
+
+Declaratively create graphics
+
+[D3.js](https://d3js.org/)
+
+A JavaScript library for manipulating documents based on data. D3 helps you bring data to life using HTML, SVG, and CSS. D3&#39;s emphasis on web standards gives you the full capabilities of modern browsers without tying yourself to a proprietary framework, combining powerful visualization components and a data-driven approach to DOM manipulation.
+
+[Palladio](http://hdlab.stanford.edu/palladio/)
+
+Visualize Complex Historical Data with Ease
+
+[Miriam Posner&#39;s Guide to Palladio](http://miriamposner.com/blog/getting-started-with-palladio/)
+
+
+
+[Google Fusion Tables](https://fusiontables.google.com/)
+
+[Miriam Posner&#39;s Guide to Fusion Tables](http://miriamposner.com/blog/google-fusion-table-basics-with-ius-cushman-collection/)
+
+
+
+[Raw Graphs](http://app.rawgraphs.io/)
+
+RAW Graphs aims at providing a missing link between spreadsheet applications (e.g. Microsoft Excel, Apple Numbers, OpenRefine) and vector graphics editors (e.g. Adobe Illustrator, Inkscape, Sketch).
+
+[Tableau Public](https://public.tableau.com/en-us/s/)
+
+Yale has offered workshops on Tableau multiple times in the past and will likely do so again
+
+
+
+Pelagios
+
+[Tutorial by Johanna Drucker](http://dh101.humanities.ucla.edu/?page_id=15)
+
+
+
+**Text Analysis**
+
+[TreeTagger](http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/)
+
+The TreeTagger is a tool for annotating text with part-of-speech and lemma information.
+
+
+
+[Voyant](http://voyant-tools.org/)
+
+Voyant Tools is a web-based reading and analysis environment for digital texts.
+
+
+
+[AntConc](http://www.laurenceanthony.net/software/antconc/)
+
+A freeware corpus analysis toolkit for concordancing and text analysis.
+
+[Wordle](http://www.wordle.net/create)
+
+Word Cloud Generator
+
+
+
+[Bookworm](https://github.com/Bookworm-project/BookwormDB)
+
+Given simply formatted files and metadata, it creates an efficient and easily queryable MySQL database that can make full use of all the metadata and lexical data in the original source. It also includes a powerful API for asking a variety of unigrammatic queries about that data.
+
+[Hypothesis](https://web.hypothes.is/)
+
+Collaborative annotation of digital texts
+
+[TEI Tagging](http://teibyexample.org/)
+
+
+
+**NLP**
+
+[Stanford Core NLP](https://stanfordnlp.github.io/CoreNLP/)
+
+[Natural Language Toolkit](http://www.nltk.org/)
+
+[Mallet](http://mallet.cs.umass.edu/)
+
+MALLET is a Java-based package for statistical natural language processing, document classification, clustering, topic modeling, information extraction, and other machine learning applications to text.
+
+
+
+**Project Planning**
+
+[UCLA – Digital Project Toolkit](http://www.library.ucla.edu/special-collections/programs-projects/digital-projects-special-collections)
+
+[Yale DH Lab Project Guide](http://dhlab.yale.edu/guides.html)
+
+[How Did They Make That? - Video by Miriam Posner](http://miriamposner.com/blog/how-did-they-make-that-the-video/)
+
