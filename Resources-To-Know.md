@@ -74,6 +74,8 @@ _Digital Humanities: Using tools from the 1990s to answer questions from the 196
 
 * [Digital Resource Tools Directory](http://dirtdirectory.org/)
 
+* [List of Digital Tools From 2017 research fellowship](https://dssrf.blogs.bucknell.edu/digital-tools/)
+
 <br>
 
 **Data Manipulation / Data Cleaning**
