@@ -121,6 +121,9 @@ A JS library for mobile-friendly maps (see an example of mapping New Haven trees
 
 **Data Visualization**
 
+* [Databasic.io](https://databasic.io/en/)
+_A suite of tools useful for researchers including WTFcsv (describes csv files), WordCounter, SameDiff (compares two text files), and Connect the Dots (analyzing data as a network)._
+
 * [30 Free Data Visualization Tools](https://www.computerworld.com/article/2506820/business-intelligence/business-intelligence-chart-and-image-gallery-30-free-tools-for-data-visualization-and-analysis.html)
 
 * [ggplot2](http://ggplot2.org/)
@@ -129,11 +132,11 @@ Declaratively create graphics
 
 * [D3.js](https://d3js.org/)
 
-A JavaScript library for manipulating documents based on data. D3 helps you bring data to life using HTML, SVG, and CSS. D3&#39;s emphasis on web standards gives you the full capabilities of modern browsers without tying yourself to a proprietary framework, combining powerful visualization components and a data-driven approach to DOM manipulation.
+_A JavaScript library for manipulating documents based on data. D3 helps you bring data to life using HTML, SVG, and CSS. D3&#39;s emphasis on web standards gives you the full capabilities of modern browsers without tying yourself to a proprietary framework, combining powerful visualization components and a data-driven approach to DOM manipulation._
 
 * [Palladio](http://hdlab.stanford.edu/palladio/)
 
-Visualize Complex Historical Data with Ease
+_Visualize Complex Historical Data with Ease_
 
 [Miriam Posner&#39;s Guide to Palladio](http://miriamposner.com/blog/getting-started-with-palladio/)
 
