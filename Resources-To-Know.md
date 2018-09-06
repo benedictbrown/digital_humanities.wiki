@@ -76,11 +76,16 @@ _Digital Humanities: Using tools from the 1990s to answer questions from the 196
 
 <br>
 
-**Data Manipulation**
+**Data Manipulation / Data Cleaning**
 
 * [Open Refine](http://openrefine.org/) _OpenRefine (formerly Google Refine) is a powerful tool for working with messy data: cleaning it; transforming it from one format into another; and extending it with web services and external data. Available in multiple languages. Be sure to see this [introduction to open refine](http://www.meanboyfriend.com/overdue_ideas/wp-content/uploads/2014/11/Introduction-to-OpenRefine-handout-CC-BY.pdf) by Owen Stephens._
 
 * [School of Data](https://schoolofdata.org/courses/#Essentials) _Guide to getting started with data, and a "Gentle Introduction to Data Cleaning"._
+
+* [TextCleanr](http://www.textcleanr.com/) _Remove email indents, HTML tags, MS word characters, find and replace, clean up spacing, capitalize, lowercase, line breaks, word characters and more._
+
+* [Lexos](http://lexos.wheatoncollege.edu/upload) _Offers data scrubbing as well as a host of other tools like word clouds, word clustering, etc._
+
 <br>
 
 **Mapping / Plotting**
