@@ -80,6 +80,8 @@ _Digital Humanities: Using tools from the 1990s to answer questions from the 196
 
 **Data Manipulation / Data Cleaning**
 
+* _There are a number of great places to get data sets. Many researchers post their data to GitHub, university websites often host data as well. A particularly large resource of data can be found on [Data.gov](Data.gov)_
+
 * [Open Refine](http://openrefine.org/) _OpenRefine (formerly Google Refine) is a powerful tool for working with messy data: cleaning it; transforming it from one format into another; and extending it with web services and external data. Available in multiple languages. Be sure to see this [introduction to open refine](http://www.meanboyfriend.com/overdue_ideas/wp-content/uploads/2014/11/Introduction-to-OpenRefine-handout-CC-BY.pdf) by Owen Stephens._
 
 * [School of Data](https://schoolofdata.org/courses/#Essentials) _Guide to getting started with data, and a "Gentle Introduction to Data Cleaning"._
