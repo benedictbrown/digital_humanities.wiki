@@ -37,29 +37,23 @@ Training on TEI markup, codicology, and more. Find more information and a schedu
 **Blogs**
 
 * [Miriam Posner&#39;s Blog](http://miriamposner.com/blog/)
-
 _A lot of focus on learning the fundamentals of Digital Humanities, describing the courses she teaches, readings, and exercises. Links to her github page for workshops on some technologies like Palladio, Google Fusion Tables, Cytoscape, and more._
 
 
 
 * [History From Below](https://sarahemilybond.com/)
-
 _Musings on Daily Life in the Ancient and Early Medieval Mediterranean By Sarah E. Bond._
 
 * [Matthew Jockers](http://www.matthewjockers.net/)
-
 _Especially for those interested in data analytics and text mining._
 
 * [The Stone and the Shell](https://tedunderwood.com/)
-
 _Text mining, Google N-Grams, 18th and 19th century literature_
 
 * [Catherine D&#39;Ignazio&#39;s Blog](http://www.kanarinka.com/)
-
-Focus on data literacy, feminist tech, civic art, data visualization, and democratizing data and techonology.
+_Focus on data literacy, feminist tech, civic art, data visualization, and democratizing data and technology._
 
 * [Sapping Attention](http://sappingattention.blogspot.com/)
-
 _Digital Humanities: Using tools from the 1990s to answer questions from the 1960s about 19th century America by Ben Schmidt_
 
 
@@ -92,8 +86,7 @@ _Digital Humanities: Using tools from the 1990s to answer questions from the 196
 * [Open Street Map](https://www.openstreetmap.org/)
 
 * [Leaflet](https://leafletjs.com/)
-
-A JS library for mobile-friendly maps (see an example of mapping New Haven trees [here](https://github.com/EEYale/WebMappingResources/blob/master/TreesWithLeaflet/dixwellTrees.geojson))
+_A JS library for mobile-friendly maps (see an example of mapping New Haven trees [here](https://github.com/EEYale/WebMappingResources/blob/master/TreesWithLeaflet/dixwellTrees.geojson))_
 
 <br>
 
@@ -131,34 +124,26 @@ _A suite of tools useful for researchers including WTFcsv (describes csv files),
 Declaratively create graphics
 
 * [D3.js](https://d3js.org/)
-
 _A JavaScript library for manipulating documents based on data. D3 helps you bring data to life using HTML, SVG, and CSS. D3&#39;s emphasis on web standards gives you the full capabilities of modern browsers without tying yourself to a proprietary framework, combining powerful visualization components and a data-driven approach to DOM manipulation._
 
 * [Palladio](http://hdlab.stanford.edu/palladio/)
-
-_Visualize Complex Historical Data with Ease_
-
-[Miriam Posner&#39;s Guide to Palladio](http://miriamposner.com/blog/getting-started-with-palladio/)
+_Visualize Complex Historical Data with Ease. See [Miriam Posner&#39;s Guide to Palladio](http://miriamposner.com/blog/getting-started-with-palladio/)_
 
 
 
 * [Google Fusion Tables](https://fusiontables.google.com/)
-
-[Miriam Posner&#39;s Guide to Fusion Tables](http://miriamposner.com/blog/google-fusion-table-basics-with-ius-cushman-collection/)
+_See [Miriam Posner&#39;s Guide to Fusion Tables](http://miriamposner.com/blog/google-fusion-table-basics-with-ius-cushman-collection/)_
 
 * [Raw Graphs](http://app.rawgraphs.io/)
-
-RAW Graphs aims at providing a missing link between spreadsheet applications (e.g. Microsoft Excel, Apple Numbers, OpenRefine) and vector graphics editors (e.g. Adobe Illustrator, Inkscape, Sketch).
+_RAW Graphs aims at providing a missing link between spreadsheet applications (e.g. Microsoft Excel, Apple Numbers, OpenRefine) and vector graphics editors (e.g. Adobe Illustrator, Inkscape, Sketch)._
 
 * [Tableau Public](https://public.tableau.com/en-us/s/)
-
-Yale has offered workshops on Tableau multiple times in the past and will likely do so again
+_Yale has offered workshops on Tableau multiple times in the past and will likely do so again_
 
 
 
 * [Pelagios](http://commons.pelagios.org/)
-
-[Tutorial by Johanna Drucker](http://dh101.humanities.ucla.edu/?page_id=15)
+_See the [Tutorial by Johanna Drucker](http://dh101.humanities.ucla.edu/?page_id=15)_
 
 <br>
 
@@ -166,34 +151,28 @@ Yale has offered workshops on Tableau multiple times in the past and will likely
 **Text Analysis**
 
 * [TreeTagger](http://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/)
-
-The TreeTagger is a tool for annotating text with part-of-speech and lemma information.
+_The TreeTagger is a tool for annotating text with part-of-speech and lemma information._
 
 
 
 * [Voyant](http://voyant-tools.org/)
-
-Voyant Tools is a web-based reading and analysis environment for digital texts.
+_Voyant Tools is a web-based reading and analysis environment for digital texts._
 
 
 
 * [AntConc](http://www.laurenceanthony.net/software/antconc/)
-
-A freeware corpus analysis toolkit for concordancing and text analysis.
+_A freeware corpus analysis toolkit for concordancing and text analysis._
 
 * [Wordle](http://www.wordle.net/create)
-
-Word Cloud Generator
+_Word Cloud Generator_
 
 
 
 * [Bookworm](https://github.com/Bookworm-project/BookwormDB)
-
-Given simply formatted files and metadata, it creates an efficient and easily queryable MySQL database that can make full use of all the metadata and lexical data in the original source. It also includes a powerful API for asking a variety of unigrammatic queries about that data.
+_Given simply formatted files and metadata, it creates an efficient and easily queryable MySQL database that can make full use of all the metadata and lexical data in the original source. It also includes a powerful API for asking a variety of unigrammatic queries about that data._
 
 * [Hypothesis](https://web.hypothes.is/)
-
-Collaborative annotation of digital texts
+_Collaborative annotation of digital texts_
 
 * [TEI Tagging](http://teibyexample.org/)
 
@@ -206,8 +185,7 @@ Collaborative annotation of digital texts
 * [Natural Language Toolkit](http://www.nltk.org/)
 
 * [Mallet](http://mallet.cs.umass.edu/)
-
-MALLET is a Java-based package for statistical natural language processing, document classification, clustering, topic modeling, information extraction, and other machine learning applications to text.
+_MALLET is a Java-based package for statistical natural language processing, document classification, clustering, topic modeling, information extraction, and other machine learning applications to text._
 
 <br>
 
