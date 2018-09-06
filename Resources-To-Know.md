@@ -80,6 +80,7 @@ _Digital Humanities: Using tools from the 1990s to answer questions from the 196
 **Mapping / Plotting**
 
 
+* [ArcGIS](http://www.arcgis.com/index.html)_Yale has an enterprise account that you can access by typing "yalemaps" in the enterprise login._
 
 * [Plotly - line charts in Python](https://plot.ly/python/line-charts/)
 
