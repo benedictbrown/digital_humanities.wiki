@@ -1,0 +1,7 @@
+# JavaScript
+
+Among widely used programming languages, JavaScript is arguably the weirdest and most reviled.  Every common programming language has enough quirks to generate a constant stream of vitriol, but javascript excels in this regard.  The syntax is clunky, the semantics are bizarre, it's nearly impossible to execute efficiently, and it lacks a standard mechanism to break projects into multiple files.  It's also the only option for web programming, because it's the only language supported by all major web browsers.  Since we're now stuck with it, recent revisions to the language standard have focused on making it more rational and easier to execute efficiently.  Like HTML, it has mostly been shaped by immediate commercial imperatives rather than thoughtful design.
+
+## History
+
+JavaScript was created by Brendan Eich at Netscape in 10 days in 1995.  The starting point was, "come create Scheme in the browser."  If you aren't familiar with Scheme, think Racket if you're from Yale or OCaml if you're from Harvard.  Netscape and Microsoft were at war over the web in 1995: Microsoft saw web sites that worked on any platform as a serious threat to Windows and MS Office, and Netscape had grand visions of world dominance of its own.  In response to Microsoft releasing
