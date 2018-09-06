@@ -120,8 +120,7 @@ _A suite of tools useful for researchers including WTFcsv (describes csv files),
 * [30 Free Data Visualization Tools](https://www.computerworld.com/article/2506820/business-intelligence/business-intelligence-chart-and-image-gallery-30-free-tools-for-data-visualization-and-analysis.html)
 
 * [ggplot2](http://ggplot2.org/)
-
-Declaratively create graphics
+_Declaratively create graphics_
 
 * [D3.js](https://d3js.org/)
 _A JavaScript library for manipulating documents based on data. D3 helps you bring data to life using HTML, SVG, and CSS. D3&#39;s emphasis on web standards gives you the full capabilities of modern browsers without tying yourself to a proprietary framework, combining powerful visualization components and a data-driven approach to DOM manipulation._
