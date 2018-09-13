@@ -44,6 +44,8 @@ Training on TEI markup, codicology, and more. Find more information and a schedu
 
 * [Project Gutenberg](https://www.gutenberg.org/) _Over 57,000 Digitized Books_
 
+* [Jacob's books-as-text-files](https://github.com/benedictbrown/digital_humanities/tree/master/corpuses) (don't judge me for the selections)
+
 <br>
 
 
@@ -226,4 +228,3 @@ _MALLET is a Java-based package for statistical natural language processing, doc
 * [Yale DH Lab Project Guide](http://dhlab.yale.edu/guides.html)
 
 * [How Did They Make That? - Video by Miriam Posner](http://miriamposner.com/blog/how-did-they-make-that-the-video/)
-
