@@ -173,6 +173,9 @@ _The TreeTagger is a tool for annotating text with part-of-speech and lemma info
 * [Voyant](http://voyant-tools.org/)
 _Voyant Tools is a web-based reading and analysis environment for digital texts._
 
+* [Mallet](http://mallet.cs.umass.edu/)
+_**Ma**chine **L**earning for **L**anguag**e T**oolkit_
+
 
 
 * [AntConc](http://www.laurenceanthony.net/software/antconc/)
