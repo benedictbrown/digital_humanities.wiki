@@ -34,6 +34,17 @@ Training on TEI markup, codicology, and more. Find more information and a schedu
 
 <br>
 
+**Data Sources**
+
+* [Folger Digital Texts](https://www.folgerdigitaltexts.org)_Downloadable versions of Shakespeare's plays, encoded with TEI_
+
+* [Data.gov](data.gov)_All Publicly available government data, sortable by data type._
+
+* [Project Gutenberg](https://www.gutenberg.org/)_Over 57,000 Digitized Books_
+
+<br>
+
+
 **Blogs**
 
 * [Miriam Posner&#39;s Blog](http://miriamposner.com/blog/)
