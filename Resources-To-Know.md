@@ -192,7 +192,7 @@ _**Ma**chine **L**earning for **L**anguag**e T**oolkit_
 
 
 * [AntConc](http://www.laurenceanthony.net/software/antconc/)
-_A freeware corpus analysis toolkit for concordancing and text analysis._
+_A freeware corpus analysis toolkit for concordancing and text analysis. See the programming historians guide [here](https://programminghistorian.org/en/lessons/corpus-analysis-with-antconc)_
 
 * [Wordle](http://www.wordle.net/create)
 _Word Cloud Generator_
@@ -211,7 +211,7 @@ _Collaborative annotation of digital texts_
 
 **NLP**
 
-* [Stanford Core NLP](https://stanfordnlp.github.io/CoreNLP/)
+* [Stanford Core NLP](https://stanfordnlp.github.io/CoreNLP/) see the DH Lab's walk-through of NER [here](https://github.com/YaleDHLab/lab-workshops/tree/master/named-entity-recognition).
 
 * [Natural Language Toolkit](http://www.nltk.org/)
 
