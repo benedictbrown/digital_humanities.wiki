@@ -34,10 +34,25 @@ Next, start the (vue-cli tutorial)[https://cli.vuejs.org/guide/prototyping.html]
 
 ## Creating Your Own Components
 
-Once you have vue-cli set up, check out the "Single File Component" section of the Vue.js Guide (not the vue-cli guide).  This shows you how to group the HTML, CSS, and JavaScript for a Vue component into a single .vue file.  When you create a vue application using vue-cli, you'll get a basic Hello, World application with just such a component (called "App.vue").
+Once you have vue-cli set up, check out the "Single File Component" section of the Vue.js Guide (not the vue-cli guide).  This shows you how to group the HTML, CSS, and JavaScript for a Vue component into a single .vue file.  When you create a vue application using vue-cli, you'll get a basic Hello, World application with just such a component (called "App.vue").  App.vue in turn uses HelloWord.vue, which lives in the components subdirectory.
 
 ## Debugging
 
-Vue maintains a chrome plugin called Vue.js devtools to help you debug your application.  You can find it through the Chrome plugin finder, and there is also a link to install it within the vue-cli GUI.
+Although you can use your browser's debugger for vue apps, it's a little more complex than debugging raw JavaScript code.  The problem is that your vue code gets processed into a mess of javascript code that gets clumped together with the code for vue itself and any other libraries you installed via npm.  So you'll be debugging a giant, unreadable JavaScript file without clear correspondences to your original source code.
 
-If you use Cloud9 for development, it's integrated JavaScript debugger also support Vue, and should work well.
+*Source Maps*: Since every substantial web application runs into this problem, whether it uses Vue, React, Angular, or any other framework, webpack (which is responsible for clumping everything together) can also produce source maps that link the giant, unreadable JavaScript file back to your original source code.  Browsers understand these source maps, and use them to present a list of your original source files on which you can set breakpoints.
+
+To enable source maps in your vue project, create a file called `vue.config.js` in your main project directory, and add this to it:
+
+`
+module.exports = {
+  configureWebpack: {
+    devtool: 'source-map'
+  }
+}
+`
+In Chrome's developer tools, you will now be able to access your original source file under the `webpack://` section of the Sources pane.
+
+*Viewing component state:* Vue maintains a chrome plugin called Vue.js devtools that adds a Vue pane to the developer tools.  In the view pane, you can see the structure of your page broken down by Vue componnets (similar to the Elements pane that breaks it down by HTML elements).  You can also see the `data` properties of each component and manipulate their values.  You can find the plugin through the Chrome plugin finder, and there is also a link to install it within the vue-cli GUI.
+
+*Other Development Tools:* If you use Cloud9 for development, it's integrated JavaScript debugger also support Vue, and should work well.  If you want to use (Visual Studio Code)[https://code.visualstudio.com/], check out (Vue's VS Code integration instructions)[https://vuejs.org/v2/cookbook/debugging-in-vscode.html].  Where the instructions talk about different version of Vue-CLI, remember that you are using version 3.
