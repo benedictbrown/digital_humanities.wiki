@@ -2,6 +2,16 @@
 
 Among widely used programming languages, JavaScript is arguably the weirdest and most reviled.  Every common programming language has enough quirks to generate a constant stream of vitriol, but javascript excels in this regard.  The syntax is clunky, the semantics are bizarre, it's nearly impossible to execute efficiently, and it lacks a standard mechanism to break projects into multiple files.  It's also the only option for web programming, because it's the only language supported by all major web browsers.  Since we're now stuck with it, recent revisions to the language standard have focused on making it more rational and easier to execute efficiently.  Like HTML, it has mostly been shaped by immediate commercial imperatives rather than thoughtful design.
 
+## Resources and Tutorials
+
+[Eloquent Javascript](https://eloquentjavascript.net/): An on-line JavaScript textbook that covers ES2015+-style javascript (i.e. modern javascript).  The first six chapters are especially useful.
+
+[W3Schools JS Tutorial](https://www.w3schools.com/js/): W3Schools is an excellent site for both references and tutorials of many web-related languages and technologies, including javascript.  Like nearly all javascript tutorials, it's old-style javascript with modern javascript features introduced in the later chapters (starting with "JS Strict Mode").  This is a bit unfortunate, especially because you should *always* use the `let` keyword ("JS Let") rather than the `var` introduced in "JS Variables").  But it's a fairly small price to pay for a simple, clear tutorial that starts from the very beginning.
+
+[MDN Javascript Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript): The Mozilla Developer Network is as close as you get to an "official" language reference for Javascript (and HTML and CSS).  It's more clearly written than many official language references, but still more useful as a reference than a tutorial.
+
+Google: Javascript of course has a large footprint on the web, so googling any questions about syntax, error messages, or how to do something almost always turns up useful resources.  In addition to W3Schools, MDN, and other quality sites, you will almost fish up StackOverflow links where your exact question was asked and answered, or other pages with good explanations and example code.  Just make sure to document any web sites you use in your pset comments!
+
 ## History
 
 JavaScript was created by Brendan Eich at Netscape in 10 days in 1995.  The starting point was, "come create Scheme in the browser."  If you aren't familiar with Scheme, think Racket if you're from Yale or OCaml if you're from Harvard.  The wrinkle was that Netscape was already heavily pushing Java for web programming, and Scheme is totally different.
