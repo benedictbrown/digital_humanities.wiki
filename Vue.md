@@ -18,7 +18,7 @@ You can also add the `v-for` attribute to an HTML element to make a copy of the 
 
 *Components:* The "Components In-Depth" section of the guide explains the other major aspect of Vue.  You can create reusable components, such as a date picker, and create a custom tag to use in your HTML.  Now whenever you need a date picker, you can just include a `<date-picker/>` declaration with the appropriate attributes in your HTML.
 
-There are numerous components available online--typically you'll install them in a Node environment via npm.  Check out (Bootstrap-Vue)[https://bootstrap-vue.js.org/], (awesome-vue)[https://github.com/vuejs/awesome-vue], (https://curated.vuejs.org/)[https://curated.vuejs.org/] for example.  Bootstrap-Vue in particular will probably give you most of what you need (except date pickers).  Boostrap is a very widely used web UI library backed by Twitter; bootstrap-vue integrates it with the vue framework.
+There are numerous components available online--typically you'll install them in a Node environment via npm.  Check out [Bootstrap-Vue](https://bootstrap-vue.js.org/), [vuetify](https://vuetifyjs.com), [quasar](https://quasar.dev), [awesome-vue](https://github.com/vuejs/awesome-vue), [https://curated.vuejs.org/](https://curated.vuejs.org/) for example.  Bootstrap-Vue in particular will probably give you most of what you need (except date pickers).  Boostrap is a very widely used web UI library backed by Twitter; bootstrap-vue integrates it with the vue framework.
 
 ## Node Integration
 
@@ -31,6 +31,8 @@ Start by installing vue-cli globally.  Assuming you already have Node and npm in
 You will be prompted to enter your password.  On Windows, don't include the `sudo` part of the command, but you may need to run the Command Prompt as administrator.
 
 Next, start the (vue-cli tutorial)[https://cli.vuejs.org/guide/prototyping.html] at the "Instant Prototyping" section.  (The overview is a bunch of gibberish, and the installation section is just the above install command.)  You'll see that you have access to a `vue` command for creating vue projects, running them, and so on.  The coolest feature is `vue ui` that opens up a GUI in your web browser for creating, starting, stopping, and configuring vue applications.  Under the hood, this creates a Node environment and installs and configures the necessary modules to create a vue application.  When you run the application through the GUI or via the `npm run serve` command, it should automatically rebuild your project and reload the server when you modify your code.
+
+If you use quasar, you'll need to use quasar-cli instead of vue-cli.  It's very similar to vue-cli, and the quasar web site includes installation and usage instructions.
 
 ## Creating Your Own Components
 
